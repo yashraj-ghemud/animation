@@ -6,8 +6,7 @@ A short 3D film that you play by scrolling. One seed falls into dead ground, and
 
 **[Watch →](https://yashraj-ghemud.github.io/animation/)**
 
-<img src=".github/readme-assets/screen.jpg" alt="Screenshot of The Last Seed" width="49%">
-<img src=".github/readme-assets/screen2.jpg" alt="Screenshot of The Last Seed" width="49%">
+<img src=".github/readme-assets/screen.jpg" alt="Screenshot of The Last Seed" width="48%"> <img src=".github/readme-assets/screen2.jpg" alt="Screenshot of The Last Seed" width="48%">
 
 - Scroll to move the story forward, or back.
 - Drawn live by code. There is no video file.
